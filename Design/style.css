@@ -49,15 +49,15 @@ body{
 	flex-direction: vertical;
 	gap: var(--row-gap);
   border-radius: 60px;
-  justify-content: flex-start;
-  align-items: flex-start;
-  text-align:left;
+  justify-content: center; 
+  align-items: flex-start;    
+  text-align: center;
   margin-top: 10px;
   margin-left: 60px;
   margin-right: 60px;
 }
 .content h1{
-text-align: center;
+justify-content:center;
 }
 
 .link-box{
