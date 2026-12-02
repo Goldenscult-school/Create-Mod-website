@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="design/form.css">
+    <title>Form</title>
+</head>
+<body>
+    <div class="header">
+        <div class="row">
+            <div class="col-1"><a href="#header"   class=link-box>home</a></div>
+            <div class="col-1"><a href="#video"    class=link-box>video</a></div>
+            <div class="col-1"><a href="#content"  class=link-box>info</a></div>
+            <div class="col-1"><a href="gallery"   class=link-box>gallery</a></div>
+            <div class="col-1"><a href="downloads" class=link-box>downloads</a></div>
+        </div>
+    </div>
+
+    <div class="form-container" style="background-color: #f9dda5;">
+     <div class ="col-12">
+            
+
+        <h2>please give us your feedback</h2>
+
+        <form method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+            <br>
+            <label for="ideas">:</label>
+            <textarea id="ideas" name="ideas" optional></textarea>
+
+            <p> what is ur opinion on our website?</p>
+
+            <input type="radio" id="good" name="opinion" value="good">
+            <label for="good">good</label><br>
+            <input type="radio" id="meh" name="opinion" value="meh">
+            <label for="meh">meh</label><br>
+            <input type="radio" id="bad" name="opinion" value="bad">
+            <label for="bad">bad</label>
+            <br>
+            <button type="submit">Submit</button>
+
+        </form>
+      </div>
+    </div>
+</body>
+</html>
