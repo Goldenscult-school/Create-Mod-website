@@ -165,3 +165,9 @@ a {
 ::-webkit-scrollbar-thumb:hover {
   background: #e16704;
 }
+
+.special_image {
+  transform: scale(1.73);
+  transform-origin: top left;
+  margin-bottom: 50px;
+}
