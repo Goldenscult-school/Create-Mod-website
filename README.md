@@ -1,30 +1,3 @@
-# Project
+bugs:
+some boxes might be bigger than others with smaller screen sizes 
 
-Backend
-
-
-# Later Ideas
-1 def feature
-
-schematics:
-addons
-desciption
-download
-
-1 approve / deny
-
-
-Modpack:
-Game version
-Modloader
-platform
-description
-
-1 approve / deny
-
-Login / sign in:
-Email
-Username
-Password
-
-#Newsletter True/False
