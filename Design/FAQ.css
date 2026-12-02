@@ -47,6 +47,15 @@ body{
     color: #f9dda5;
 }
 
+summary {
+    cursor: pointer;
+    transition: color 1s ease;
+}
+
+summary:hover {
+    color: #000000;
+}
+
 .row {
     display: flex;
     gap: 10px;
