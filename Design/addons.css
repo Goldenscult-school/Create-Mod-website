@@ -45,6 +45,7 @@ body {
     margin-top: 5px;
 }
 
+
 .row {
     display: flex;
     flex-wrap: nowrap;
@@ -171,3 +172,9 @@ a {
     transform-origin: top left;
     margin-bottom: 50px;
 }
+
+.col-121 {
+  flex-grow: 0;
+  flex-basis: 100%;
+}
+
