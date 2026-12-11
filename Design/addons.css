@@ -42,7 +42,7 @@ body {
 }
 
 .footer {
-    margin-top: 5px;
+  margin-top: 5px;
 }
 
 .row {
@@ -53,9 +53,9 @@ body {
 }
 
 @media screen and (max-width: 549.98px) {
-  .row {
-    flex-wrap: wrap;
-  }
+    .row {
+        flex-wrap: wrap;
+    }
 
 }
 
@@ -65,6 +65,7 @@ body {
     flex-grow: 1;
     flex-shrink: 1;
     align-items: center;
+    border: 1px solid #000;
 
 }
 
@@ -147,27 +148,33 @@ a {
 }
 
 ::-webkit-scrollbar {
-  width: 10px;
+    width: 10px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #885406;
-  border-radius: 5px;
+    background: #885406;
+    border-radius: 5px;
 }
 
 
 ::-webkit-scrollbar-thumb {
-  background: #ce871d;
-  border-radius: 5px;
+    background: #ce871d;
+    border-radius: 5px;
 }
 
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #e16704;
+    background: #e16704;
 }
 
 .special_image {
-  transform: scale(1.73);
-  transform-origin: top left;
-  margin-bottom: 50px;
+    transform: scale(1.73);
+    transform-origin: top left;
+    margin-bottom: 50px;
 }
+
+.col-121 {
+  flex-grow: 0;
+  flex-basis: 100%;
+}
+
